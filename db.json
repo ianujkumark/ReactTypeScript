@@ -1,0 +1,76 @@
+{
+  "EmployeeData": [
+    {
+      "id": "1",
+      "name": "awdwdbjafsdfdsd",
+      "role": "Frontend Developer",
+      "age": 28,
+      "email": "john.doe@example.com",
+      "city": "New York",
+      "isActive": true
+    },
+    {
+      "id": "2",
+      "name": "Jane Smithhhhhh",
+      "role": "Backend Developerrrr",
+      "age": 32,
+      "email": "jane.smith@example.commmm",
+      "city": "Los Angeles",
+      "isActive": false
+    },
+    {
+      "id": "3",
+      "name": "Michael Brown",
+      "email": "michael.brown@example.com",
+      "age": 25,
+      "city": "Chicago",
+      "role": "UI/UX Designer",
+      "isActive": true
+    },
+    {
+      "id": "4",
+      "name": "Emily Johnson",
+      "email": "emily.johnson@example.com",
+      "age": 30,
+      "city": "Houston",
+      "role": "Project Manager",
+      "isActive": true
+    },
+    {
+      "id": "5",
+      "name": "David Wilson",
+      "email": "david.wilson@example.com",
+      "age": 27,
+      "city": "San Francisco",
+      "role": "DevOps Engineer",
+      "isActive": false
+    },
+    {
+      "id": "329743",
+      "name": "Anuj Kumar Kanojiya",
+      "email": "ianujkumark@gmail.com",
+      "age": 23,
+      "city": "Blr",
+      "role": "Backend Developer",
+      "isActive": true
+    },
+    {
+      "id": "406402",
+      "name": "awdwdbjafsdfdsd",
+      "email": "john.doe@example.com",
+      "age": 23,
+      "city": "vghv",
+      "role": "Frontend Developer",
+      "isActive": false
+    },
+    {
+      "id": "763304",
+      "name": "ZETA",
+      "role": "Backend Developer",
+      "age": 34,
+      "email": "dkjasbjks@gmail.com",
+      "city": "Blr",
+      "isActive": false
+    }
+  ]
+}
